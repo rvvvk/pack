@@ -21,6 +21,7 @@ Enjoy
 7. Voob's shiny crown
 8. Catppucin (Mocha) GUI
 9. Fusion connection blocks
+10. FIxed Punchy Animations
 
 
 
