@@ -1,8 +1,9 @@
+![config](https://github.com/r7vv/pack/blob/main/misc/zkfrppk.png)
 👻 All the nice things that i like & use complied into 1
 - [1. ❔ How to use](#1--how-to-use)
 - [2. ➕ Feature list](#2--feature-list)
 
-<a href="https://modrinth.com/mod/fusion-connected-textures"><img alt="Fusion" width="200" src="https://raw.githubusercontent.com/CelestialAbyss/badges/refs/heads/main/fusion/requires/compact_vector.svg"></a>
+<a href="https://modrinth.com/mod/fusion-connected-textures"><img alt="Fusion" width="200" src="https://raw.githubusercontent.com/CelestialAbyss/badges/refs/heads/main/fusion/requires/compact_vector.svg"></a> (if you get the fusion edition)
 
 ## 1. ❔ How to use
 1. Download the [👻.zip](https://github.com/r7vv/pack/blob/main/%F0%9F%91%BB.zip) from the repo
